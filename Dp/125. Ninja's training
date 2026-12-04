@@ -1,0 +1,13 @@
+import java.util.*;
+
+class Solution {
+    public int ninjaTraining(int[][] matrix) {
+        int n = matrix.length;
+
+        int[][] dp = new int[n][4];
+
+        // Your code here
+
+        return dp[n-1][3];
+    }
+}
