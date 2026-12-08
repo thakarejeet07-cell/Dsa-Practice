@@ -22,7 +22,6 @@ class Solution {
         int pick = nums[i] + helper(i + 2, nums, end);
         int skip = helper(i + 1, nums, end);
 
-        return dp[i] = Math.max(pick, skip);
-       
+        return dp[i] = Math.max(pick, skip);   
     }
 }

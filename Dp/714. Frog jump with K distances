@@ -21,7 +21,6 @@ class Solution {
                 dp[i] = Math.min(dp[i], cost);
             }
         }
-
         return dp[n - 1];
     }
 }
