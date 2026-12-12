@@ -1,0 +1,26 @@
+
+import java.util.*;
+
+class Solution {
+    public List<List<Integer>> subsets(int[] nums) {
+        ArrayList<List<Integer>> list = new ArrayList<>();
+        helper(nums, list, new ArrayList<>(), 0);
+        return list;
+    }
+
+    public void helper(int[] nums, ArrayList<List<Integer>> list,
+                       List<Integer> currList, int i) {
+
+        if (i == nums.length) {
+            list.add(new ArrayList<>(currList));
+            return;
+        }
+
+        currList.add(nums[i]);
+        helper(nums, list, currList, i + 1);
+
+        currList.remove(currList.size() - 1);
+
+        helper(nums, list, currList, i + 1);
+    }
+}
