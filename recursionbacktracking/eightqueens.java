@@ -1,4 +1,4 @@
-package recursionbacktracking;
+
 
 public class eightqueens {
     static int count = 0;
