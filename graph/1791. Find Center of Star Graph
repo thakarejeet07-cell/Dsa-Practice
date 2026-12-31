@@ -1,0 +1,18 @@
+import java.util.*;
+
+class Solution {
+    public int findCenter(int[][] edges) {
+        HashSet<Integer> set = new HashSet<>();
+        for(int[] arr : edges){
+            if(set.contains(arr[0])){
+                return arr[0];
+            }
+                        if(set.contains(arr[1])){
+                return arr[1];
+            }
+            set.add(arr[0]);
+            set.add(arr[1]);
+        }
+        return -1;
+    }
+}
