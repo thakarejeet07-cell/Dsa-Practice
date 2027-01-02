@@ -1,0 +1,25 @@
+class Solution {
+    public int secondHighest(String s) {
+        PriorityQueue<Integer> pq = new PriorityQueue<>(Collections.reverseOrder());
+
+        for (char c : s.toCharArray()) {
+            if (Character.isDigit(c)) {
+                pq.add(c - '0');
+            }
+        }
+
+        int max = -1;
+
+        while (!pq.isEmpty()) {
+            int num = pq.poll();
+
+            if (num < max) {
+                return num;
+            }
+
+            max = num;
+        }
+
+        return -1;
+    }
+}
